@@ -1,0 +1,6 @@
+*.o
+*.out
+*.gch
+*.pch
+*.swp
+bin/
