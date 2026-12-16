@@ -3,6 +3,7 @@
 #include <ostream>
 #include <string>
 template <typename V>
+// Representa una entrada del diccionario: una clave y su valor.
 class TableEntry {
 public:
     std::string key;
@@ -10,8 +11,10 @@ public:
     TableEntry() : key(""), value() {}
     TableEntry(std::string key) : key(key), value() {}
     TableEntry(std::string key, V value) : key(key), value(value) {}
+    // Las comparaciones usan solo la clave, no el valor.
     friend bool operator==(const TableEntry& a, const TableEntry& b) { return a.key == b.key; }
     friend bool operator!=(const TableEntry& a, const TableEntry& b) { return !(a == b); }
+    // El árbol ordenará las entradas por sus claves de texto.
     friend bool operator<(const TableEntry& a, const TableEntry& b) { return a.key < b.key; }
     friend bool operator>(const TableEntry& a, const TableEntry& b) { return a.key > b.key; }
     friend std::ostream& operator<<(std::ostream& out, const TableEntry& e) {

@@ -30,4 +30,4 @@ Los cuatro tests descargados prueban TableEntry, HashTable, BSTree y BSTreeDict.
 `testLimites` comprueba colisiones, claves vacías, duplicados, búsquedas fallidas,
 y borrado de hojas, nodos con uno o dos hijos y la raíz.
 
-GitHub queda pendiente.
+

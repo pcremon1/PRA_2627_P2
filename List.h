@@ -1,8 +1,10 @@
 #ifndef LIST_H
 #define LIST_H
 template <typename T>
+// Interfaz común: las listas concretas deben implementar estas operaciones.
 class List {
 public:
+    // El destructor virtual permite destruir correctamente una lista mediante List<T>*.
     virtual ~List() = default;
     virtual void insert(int pos, T e) = 0;
     virtual void append(T e) = 0;

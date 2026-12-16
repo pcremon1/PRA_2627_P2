@@ -2,6 +2,7 @@
 #define BSNODE_H
 #include <ostream>
 template <typename T>
+// Nodo del árbol: contiene un elemento y enlaces a los hijos izquierdo y derecho.
 class BSNode {
 public:
     T elem;
